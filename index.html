@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wyrd Home — Five apps, one home</title>
+<meta name="description" content="Projects, Clients, Finance, Hiring and Sales in one calm studio home.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>try{var t=localStorage.getItem('wyrd-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<div class="shell">
+  <aside class="rail" aria-label="Primary">
+    <a class="logo" href="#/home" aria-label="Wyrd Home">
+      <span class="logo-mark" aria-hidden="true">W</span>
+      <span class="logo-text">wyrd<span>home</span></span>
+    </a>
+
+    <label class="persona">
+      <span class="persona-label">Viewing as</span>
+      <select id="persona" class="input" aria-label="Choose persona view">
+        <option value="all">Producer — all five</option>
+        <option value="editor">Editor — Projects + Clients</option>
+        <option value="ops">Ops — Finance + Hiring</option>
+      </select>
+    </label>
+    <p class="persona-note" id="persona-note">You can see all five areas.</p>
+
+    <nav id="main-nav" aria-label="Areas"></nav>
+
+    <div class="rail-foot">
+      <a class="rail-link" href="design-system.html">Design system ↗</a>
+      <button class="btn btn-ghost btn-block" id="theme-toggle" type="button" aria-pressed="false">🌙 Dark theme</button>
+      <div class="who"><span class="avatar">AT</span><div><strong>Ayu Tripathi</strong><small>Frontend intern · Trial by Fire</small></div></div>
+    </div>
+  </aside>
+
+  <div class="content">
+    <header class="topbar">
+      <div class="crumbs" id="crumbs" aria-live="polite">Home</div>
+      <label class="search">
+        <span aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="Search this page…  ( / )" aria-label="Search this page">
+      </label>
+      <a class="btn btn-primary top-cta" href="#/client-call">☎ Client call in 10 min</a>
+    </header>
+    <main id="app" tabindex="-1"></main>
+    <footer class="foot">Wyrd Home · Sample studio data invented for this assignment · Press 1–5 to jump between areas</footer>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
