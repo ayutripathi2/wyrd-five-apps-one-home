@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design system · Wyrd Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>try{var t=localStorage.getItem('wyrd-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<main style="max-width:980px">
+  <p class="eyebrow">Wyrd Home · one system for five apps</p>
+  <h1 style="margin:8px 0">Design system</h1>
+  <p class="muted" style="max-width:62ch">Warm paper, ink, one loud accent. The rule that runs through everything:
+  <strong>who is waiting on whom is shown before anything else</strong> — red means waiting on us,
+  amber means waiting on the client. Every screen in the app is built only from what's on this page.</p>
+  <p style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="btn btn-dark" href="index.html#/home">← Back to the app</a>
+    <button class="btn" id="theme-toggle" type="button">🌙 Dark theme</button></p>
+
+  <section class="section"><h2>Colours</h2>
+    <div class="swatches" style="margin-top:12px">
+      <div class="swatch"><i style="background:#f7f2e9"></i><div><b>Paper</b><br><span class="mono">--paper #F7F2E9</span></div></div>
+      <div class="swatch"><i style="background:#fffdf8"></i><div><b>Surface</b><br><span class="mono">--surface #FFFDF8</span></div></div>
+      <div class="swatch"><i style="background:#1c1914"></i><div><b>Ink</b><br><span class="mono">--ink #1C1914</span></div></div>
+      <div class="swatch"><i style="background:#e8490f"></i><div><b>Wyrd orange</b><br><span class="mono">--accent #E8490F</span></div></div>
+      <div class="swatch"><i style="background:#c62f1d"></i><div><b>Waiting on us</b><br><span class="mono">--red #C62F1D</span></div></div>
+      <div class="swatch"><i style="background:#b7791f"></i><div><b>Waiting on client</b><br><span class="mono">--mustard #B7791F</span></div></div>
+      <div class="swatch"><i style="background:#0e7569"></i><div><b>Projects teal</b><br><span class="mono">--teal #0E7569</span></div></div>
+      <div class="swatch"><i style="background:#161310"></i><div><b>Dark paper</b><br><span class="mono">dark --paper #161310</span></div></div>
+    </div>
+    <p class="muted small">Area colours (teal / mustard / green / violet / blue) only ever identify an area.
+    Red and amber only ever mean waiting. Colour is never the only signal — every tag also says it in words.</p>
+  </section>
+
+  <section class="section"><h2>Type scale</h2>
+    <div class="type-row"><span style="font:700 46px var(--display)">Display / Fraunces</span><span class="meta">46 · page titles</span></div>
+    <div class="type-row"><span style="font:600 20px var(--display)">Heading / Fraunces</span><span class="meta">20 · section titles</span></div>
+    <div class="type-row"><span>Body / Inter — the quick brown fox edits the launch film.</span><span class="meta">15 · body</span></div>
+    <div class="type-row"><span class="small muted">Small / Inter — supporting detail, timestamps.</span><span class="meta">13 · small</span></div>
+    <div class="type-row"><span class="eyebrow">Eyebrow / JetBrains Mono</span><span class="meta">11 · labels, tags</span></div>
+    <div class="type-row"><span class="quote" style="font-size:22px">“Quote / Fraunces italic — a client's own words.”</span><span class="meta">22–27 · client voice</span></div>
+  </section>
+
+  <section class="section"><h2>Spacing</h2>
+    <p class="muted small">4-point scale. Nothing in the app uses a spacing value that isn't here.</p>
+    <div class="space-row"><i style="width:4px"></i><span class="mono">--s1 · 4</span></div>
+    <div class="space-row"><i style="width:8px"></i><span class="mono">--s2 · 8</span></div>
+    <div class="space-row"><i style="width:12px"></i><span class="mono">--s3 · 12</span></div>
+    <div class="space-row"><i style="width:16px"></i><span class="mono">--s4 · 16</span></div>
+    <div class="space-row"><i style="width:24px"></i><span class="mono">--s5 · 24</span></div>
+    <div class="space-row"><i style="width:32px"></i><span class="mono">--s6 · 32</span></div>
+    <div class="space-row"><i style="width:48px"></i><span class="mono">--s7 · 48</span></div>
+    <p class="muted small">Radius: 14px cards, 9px inputs, full-round buttons &amp; tags.</p>
+  </section>
+
+  <section class="section"><h2>Components</h2>
+
+    <h3 style="margin:20px 0 8px">1 · Button</h3>
+    <p style="display:flex;gap:8px;flex-wrap:wrap;margin:0">
+      <button class="btn btn-primary">Primary action</button>
+      <button class="btn btn-dark">Dark</button>
+      <button class="btn">Secondary</button>
+      <button class="btn btn-ghost">Ghost</button>
+      <button class="btn btn-sm btn-dark">Small</button></p>
+
+    <h3 style="margin:24px 0 8px">2 · Input</h3>
+    <div class="grid grid-2">
+      <label class="small muted">Text input<input class="input" placeholder="Search clients, jobs, invoices…"></label>
+      <label class="small muted">Select<select class="input"><option>Producer — all five</option><option>Editor — Projects + Clients</option></select></label>
+    </div>
+
+    <h3 style="margin:24px 0 8px">3 · Status tag — the most important component</h3>
+    <p style="display:flex;gap:8px;flex-wrap:wrap;margin:0">
+      <span class="tag tag-us">Waiting on us</span>
+      <span class="tag tag-client">Waiting on client</span>
+      <span class="tag tag-ok">Done / healthy</span>
+      <span class="tag tag-info">In progress</span>
+      <span class="tag tag-neutral">Projects</span></p>
+
+    <h3 style="margin:24px 0 8px">4 · Card</h3>
+    <article class="card" style="max-width:480px">
+      <div style="display:flex;gap:8px;align-items:center"><h3 style="flex:1">Bloom Glow — hero film 60s</h3>
+      <span class="tag tag-client">Waiting on client</span></div>
+      <p class="muted small">Bloom Skincare · Client review · due Friday</p>
+      <div class="progress"><i style="width:80%"></i></div><p class="small muted">80% there</p>
+    </article>
+
+    <h3 style="margin:24px 0 8px">5 · Tabs</h3>
+    <div class="tabs"><button class="tab is-active">All</button><button class="tab">Waiting on us</button>
+      <button class="tab">Waiting on client</button><button class="tab">Blocked</button></div>
+
+    <h3 style="margin:24px 0 8px">6 · Table row</h3>
+    <table class="table"><thead><tr><th>Ref</th><th>Client</th><th>Amount</th><th>Status</th></tr></thead>
+      <tbody><tr><td class="mono">INV-2041</td><td>Bloom Skincare</td><td class="num"><strong>₹4,50,000</strong></td>
+      <td><span class="tag tag-client">Waiting on client</span> <span class="small">Overdue 6 days</span></td></tr></tbody></table>
+
+    <h3 style="margin:24px 0 8px">7 · Alert</h3>
+    <div class="grid">
+      <div class="alert alert-danger">🔴 <div><strong>Waiting on us, overdue.</strong> Northwind wants a firm date today.</div></div>
+      <div class="alert alert-warn">⚠️ <div><strong>Waiting on client, overdue.</strong> Bloom advance is 6 days late.</div></div>
+      <div class="alert alert-ok">✅ <div><strong>Done.</strong> Sunrise advance received.</div></div>
+    </div>
+
+    <h3 style="margin:24px 0 8px">8 · Empty state</h3>
+    <div class="empty"><span class="big">☕</span><h3>Nothing is waiting on you</h3>
+      <p>Every open item is with a client or candidate. Go make tea.</p></div>
+  </section>
+
+  <section class="section"><h2>Rules</h2>
+    <ul>
+      <li><strong>Waiting beats everything.</strong> Sort and colour by who blocks whom first; dates second.</li>
+      <li><strong>A client's own words outrank our summary</strong> — quotes are set large, in Fraunces italic.</li>
+      <li><strong>One accent.</strong> Orange is for the single most important action on a screen.</li>
+      <li><strong>Never colour alone.</strong> Every status is also written in words.</li>
+      <li><strong>Same components everywhere.</strong> Home and the client-call screen use nothing outside this page.</li>
+    </ul>
+  </section>
+</main>
+<script>
+var b=document.getElementById('theme-toggle');
+function sync(){b.textContent=document.documentElement.dataset.theme==='dark'?'☀️ Light theme':'🌙 Dark theme';}
+b.addEventListener('click',function(){var n=document.documentElement.dataset.theme==='dark'?'light':'dark';
+document.documentElement.dataset.theme=n;try{localStorage.setItem('wyrd-theme',n)}catch(e){}sync();});
+sync();
+</script>
+</body>
+</html>
